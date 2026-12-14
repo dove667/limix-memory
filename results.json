@@ -1,0 +1,22 @@
+{
+  "questions": 370,
+  "sessions": 17700,
+  "examples": 787,
+  "scores": {
+    "BM25": {
+      "recall@5": 0.911532,
+      "all@5": 0.824324,
+      "mrr": 0.907008
+    },
+    "Logistic regression": {
+      "recall@5": 0.931667,
+      "all@5": 0.859459,
+      "mrr": 0.911116
+    },
+    "LimiX-2": {
+      "recall@5": 0.927703,
+      "all@5": 0.848649,
+      "mrr": 0.926137
+    }
+  }
+}
